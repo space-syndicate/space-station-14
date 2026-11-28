@@ -32,3 +32,7 @@ ent-GasMixerFlippedAlt2 = { ent-GasMixerFlipped }
     .suffix = { ent-GasMixerFlipped.suffix }
 ent-PressureControlledValve = пневматический клапан
     .desc = Двунаправленный клапан, управляемый давлением. Открывается, если давление в выходной трубе ниже давления в контрольной трубе на 101,325 кПа.
+ent-PressureControlledValveAlt1 = { ent-PressureControlledValve }
+    .desc = { ent-PressureControlledValve.desc }
+ent-PressureControlledValveAlt2 = { ent-PressureControlledValve }
+    .desc = { ent-PressureControlledValve.desc }
