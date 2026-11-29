@@ -11,8 +11,11 @@ using Content.Shared.Movement.Systems;
 using Content.Shared.Ninja.Components;
 using Content.Shared.Ninja.Systems;
 using Content.Shared.Popups;
+using Content.Shared.Power;
+using Content.Shared.Power.Components;
 using Content.Shared.Power.EntitySystems;
 using Content.Shared.PowerCell;
+using Content.Shared.PowerCell.Components;
 using Content.Shared.Sound.Components;
 using Robust.Shared.Audio;
 using Robust.Shared.Player;
@@ -49,6 +52,7 @@ public sealed partial class IpcSystem : EntitySystem
             subs.Event<IpcFaceSelectMessage>(OnFaceSelected);
         });
         SubscribeLocalEvent<IpcComponent, PowerCellSlotEmptyEvent>(OnPowerCellEmpty);
+        SubscribeLocalEvent<BatteryComponent, RefreshChargeRateEvent>(OnCellRefreshChargeRate);
     }
     public override void Update(float frameTime)
     {
@@ -72,6 +76,10 @@ public sealed partial class IpcSystem : EntitySystem
     }
     private void OnMapInit(EntityUid uid, IpcComponent component, MapInitEvent args)
     {
+        // The IPC handles its own PowerCellDraw in OnCellRefreshChargeRate. Keeping the
+        // shared component disabled prevents it from applying the draw to carried cells.
+        _powerCell.SetDrawEnabled(uid, false);
+
         UpdateBatteryAlert((uid, component));
         _action.AddAction(uid, ref component.ActionEntity, component.DrainBatteryAction);
         _action.AddAction(uid, ref component.ChangeFaceActionEntity, component.ChangeFaceAction);
@@ -99,26 +107,67 @@ public sealed partial class IpcSystem : EntitySystem
             return;
 
         UpdateBatteryAlert((uid, component));
+
+        if (component.DrainActivated)// Corvax-IPC
+            SyncDrainer(uid, component);
     }
     private void OnToggleAction(EntityUid uid, IpcComponent component, ToggleDrainActionEvent args)
     {
         if (args.Handled)
             return;
 
-        component.DrainActivated = !component.DrainActivated;
-        _action.SetToggled(component.ActionEntity, component.DrainActivated);
-        args.Handled = true;
-
-        if (component.DrainActivated && _powerCell.TryGetBatteryFromSlot(uid, out var battery))
+        if (component.DrainActivated)
         {
-            EnsureComp<BatteryDrainerComponent>(uid);
-            _batteryDrainer.SetBattery(uid, battery.Value.Owner);
+            component.DrainActivated = false;
+        }
+        else if (_powerCell.TryGetBatteryFromSlot(uid, out _))
+        {
+            component.DrainActivated = true;
         }
         else
-            RemComp<BatteryDrainerComponent>(uid);
+        {
+            args.Handled = true;
+            _popup.PopupEntity(Loc.GetString("power-cell-no-battery"), uid, uid);
+            return;
+        }
+
+        _action.SetToggled(component.ActionEntity, component.DrainActivated);
+        args.Handled = true;
+        SyncDrainer(uid, component);
 
         var message = component.DrainActivated ? "ipc-component-ready" : "ipc-component-disabled";
         _popup.PopupEntity(Loc.GetString(message), uid, uid);
+    }
+    private void SyncDrainer(EntityUid uid, IpcComponent component)
+    {
+        if (!component.DrainActivated || !_powerCell.TryGetBatteryFromSlot(uid, out var battery))
+        {
+            RemComp<BatteryDrainerComponent>(uid);
+            return;
+        }
+
+        EnsureComp<BatteryDrainerComponent>(uid);
+        _batteryDrainer.SetBattery(uid, battery.Value.Owner);
+    }
+    private void OnCellRefreshChargeRate(Entity<BatteryComponent> ent, ref RefreshChargeRateEvent args)
+    {
+        var parent = Transform(ent).ParentUid;
+        if (!TryComp<IpcComponent>(parent, out _)
+            || !TryComp<PowerCellDrawComponent>(parent, out var draw)
+            || draw.Enabled)
+        {
+            return;
+        }
+
+        // Only the cell actually installed in the IPC slot should be drained by the IPC.
+        if (!_powerCell.TryGetBatteryFromSlot(parent, out var battery)
+            || battery.Value.Owner != ent.Owner)
+        {
+            return;
+        }
+
+        args.NewChargeRate -= draw.DrawRate;
+        _battery.TrySetChargeCooldown(ent.Owner);
     }
     private void UpdateBatteryAlert(Entity<IpcComponent> ent)
     {
