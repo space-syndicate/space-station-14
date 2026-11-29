@@ -107,7 +107,9 @@ public sealed partial class IpcSystem : EntitySystem
             return;
 
         UpdateBatteryAlert((uid, component));
-        SyncDrainer(uid, component);
+
+        if (component.DrainActivated)// Corvax-IPC
+            SyncDrainer(uid, component);
     }
     private void OnToggleAction(EntityUid uid, IpcComponent component, ToggleDrainActionEvent args)
     {
