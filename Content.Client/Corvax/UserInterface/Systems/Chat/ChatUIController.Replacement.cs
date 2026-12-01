@@ -35,7 +35,7 @@ public sealed partial class ChatUIController
 
             if (parts.Length < 2)
             continue;
-            
+
             var keyword = parts[0];
             var replacement = parts[1];
 

@@ -1,4 +1,4 @@
-﻿namespace Content.Corvax.Interfaces.Server;
+namespace Content.Corvax.Interfaces.Server;
 
 public interface IServerJoinQueueManager
 {
