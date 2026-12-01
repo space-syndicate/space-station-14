@@ -15,12 +15,12 @@
       malus: 0
     - type: MeleeWeapon
       attackRate: 3
-      soundHit: 
+      soundHit:
         path: /Audio/Corvax/Weapons/gavel.ogg
         params:
             variation: 0.03
             volume: 3
-      soundNoDamage: 
+      soundNoDamage:
         path: /Audio/Corvax/Weapons/gavel.ogg
         params:
             variation: 0.03
