@@ -158,7 +158,7 @@
     - type: MedTekCartridge
 
 - type: entity
-  parent: BasePDACartridge
+  parent: [BasePDACartridge, BaseCommandContraband]
   id: AstroNavCartridge
   name: AstroNav cartridge
   description: A program for navigation that provides GPS coordinates.
