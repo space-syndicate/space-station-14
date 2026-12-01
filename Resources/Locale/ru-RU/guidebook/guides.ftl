@@ -42,6 +42,7 @@ guide-entry-deltapressure = Разница давления
 guide-entry-atmostools = Атмосферные инструменты
 guide-entry-gasses = Газы
 guide-entry-botany = Ботаника
+guide-entry-plants = Растения
 guide-entry-shuttle-craft = Шаттлостроение
 guide-entry-networking = Сетевые соединения
 guide-entry-access-configurator = Конфигуратор доступа

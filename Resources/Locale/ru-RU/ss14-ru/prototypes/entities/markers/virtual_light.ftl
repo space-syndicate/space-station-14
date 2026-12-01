@@ -1,0 +1,1 @@
+ent-VirtualLight = Виртуальный свет
