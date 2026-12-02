@@ -77,5 +77,5 @@ seeds-cherry-name = вишня
 seeds-anomaly-berry-name = аномальные ягоды
 seeds-bloonion-name = лук-летун
 seeds-sunflower-name = подсолнух
-seeds-solarflower-name = солнцецвет
+seeds-solarflower-name = солнечник
 seeds-shadowflower-name = тенецвет
