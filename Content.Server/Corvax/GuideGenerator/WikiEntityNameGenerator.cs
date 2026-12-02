@@ -1,4 +1,4 @@
-﻿using JetBrains.Annotations;
+using JetBrains.Annotations;
 using System.IO;
 using System.Net.Http;
 using System.Text;

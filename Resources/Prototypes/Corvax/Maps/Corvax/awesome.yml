@@ -1,7 +1,7 @@
 - type: gameMap
   id: CorvaxAwesome
   mapName: 'Awesome Station'
-  mapPath: /Maps/Corvax/corvax_awesome.yml 
+  mapPath: /Maps/Corvax/corvax_awesome.yml
   minPlayers: 25
   maxPlayers: 55
   stations:
@@ -14,7 +14,7 @@
             !type:NanotrasenNameGenerator
             prefixCreator: 'TBK'
         - type: StationEmergencyShuttle
-          emergencyShuttlePath: /Maps/Corvax/Shuttles/Emergency/emergency_corvaxawesome.yml 
+          emergencyShuttlePath: /Maps/Corvax/Shuttles/Emergency/emergency_corvaxawesome.yml
         - type: StationJobs
           availableJobs:
             # command
