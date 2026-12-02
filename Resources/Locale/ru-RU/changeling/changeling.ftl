@@ -76,7 +76,7 @@ changeling-action-fail-generic = Мы не можем сделать это пр
 changeling-paused-map-name = Карта хранения личностей генокрада
 changeling-cocoon-success = Мы заключили { THE($target) } в кокон из плоти.
 changeling-cocoon-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } покрывает { THE($target) } массой плоти![/color]
-changeling-rapid-recovery-doafter = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } плоть корчится и содрогается! [/color]
+changeling-rapid-recovery-doafter = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } плоть корчится и содрогается![/color]
 
 # horror transformation
 changeling-horror-alert-time-name = Оставшееся время
