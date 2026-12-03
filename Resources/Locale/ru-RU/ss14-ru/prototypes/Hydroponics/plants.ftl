@@ -73,3 +73,6 @@ ent-PyrottonPlants = куст пирохлопока
 ent-CherryPlants = вишневое дерево
 ent-AnomalyBerryPlants = аномальные ягоды
 ent-BloonionPlants = луковица лука-летуна
+ent-SunflowerPlants = подсолнух
+ent-SolarflowerPlants = солнечник
+ent-ShadowflowerPlants = тенецвет
