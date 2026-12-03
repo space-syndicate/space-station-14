@@ -65,7 +65,7 @@ changeling-fake-mindshield-disabled = Мы прекращаем излучать
 changeling-not-enough-chemicals = У нас недостаточно химикатов.
 
 # fleshtomb
-changeling-fleshtomb-not-dead = Мы можем заключить только труп.
+changeling-fleshtomb-not-dead = Мы не можем заточить живое в кокон плоти.
 
 # rapid recovery
 changeling-rapid-recovery-dead = Мы недостаточно сильны.
