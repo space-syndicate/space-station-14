@@ -8,13 +8,31 @@
     },
     "states": [
         {
-            "name": "IAA"
+            "name": "IAA",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Magistrate"
+            "name": "Magistrate",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Pilot"
+            "name": "Pilot",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         }
     ]
 }
