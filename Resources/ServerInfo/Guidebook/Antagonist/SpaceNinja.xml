@@ -1,6 +1,10 @@
 <Document>
 # Космический Ниндзя
 
+  <Box>
+    [color=#999999][italic]"Spider of the night, silent is my bite."[/italic][/color]
+  </Box>
+
 Космический ниндзя - это роль призрака, случайно появляющаяся в середине и конце игры. Выбрав её, вы получите особое снаряжение, цели и пожелание удачи.
 
 Вы - ниндзя, но в космосе. Клан Паука отправил вас на станцию, чтобы вы устроили там всевозможный хаос: от вскрытия оружейной и убийства всего экипажа до войны с клоуном и алко-сражений.
@@ -10,6 +14,18 @@
 Вы начинаете с имплантатом растворения, так что если вы попадете в плен или захотите совершить харакири, то оставите после себя лужицу, а всё ваше ценное снаряжение не останется в руках врага.
 
 В вашем рюкзаке полно инструментов для более тонкого саботажа станции, а также ящик для выживания, если вам понадобится перекусить.
+  <Box>
+    <GuideEntityEmbed Entity="JetpackBlack"/>
+    <GuideEntityEmbed Entity="PinpointerStation"/>
+  </Box>
+
+  ## Your Suit
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="your visor"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="your suit"/>
+    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="your boots"/>
+  </Box>
 
 Так-же у вас есть джетпак и пинпоинтер, который поможет вам найти станцию.
 
@@ -44,7 +60,17 @@
 
 ## Энергетическая катана
 
+  <Box>
+    <GuideEntityEmbed Entity="ThrowingStar"/>
+    <GuideEntityEmbed Entity="Nanostraps"/>
 <GuideEntityEmbed Entity="EnergyKatana" Caption="энергетическая катана"/>
+  </Box>
+
+  Your suit's power can be used to materialize temporary weaponry.
+
+  The [color=cyan]throwing star[/color] can be thrown for reliable ranged damage, with [bold]multiple hits able to stun targets[/bold]. Great at a distance or when your gloves' shock are on cooldown. Lasts for 30 seconds.
+
+  The [color=cyan]nanostraps[/color] allow for fast restraints at any time, especially against [bold]stunned targets[/bold]. They are however very brittle; if enough damage is dealt to a cuffed victim or if you try executing them with your sword, [bold]the nanostraps will break[/bold]. Lasts for 60 seconds.
 
 Наносит большой урон и может быть вызвана по желанию, затрачивая энергию костюма пропорционально расстоянию телепортации.
 Пока вы держите её в руках, вы можете телепортироваться в любое место, которое можете видеть, то есть за большинство дверей и окон, но не за стены.
