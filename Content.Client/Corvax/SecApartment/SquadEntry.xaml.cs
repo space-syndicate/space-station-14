@@ -251,14 +251,12 @@ public sealed partial class SquadEntry : PanelContainer
             {
                 specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "dead");
             }
-            else if (sensorStatus2.DamagePercentage is { } damagePercentage)
+            else if (sensorStatus2.IconIndex is { } iconIndex)
             {
-                var index = MathF.Round(4f * damagePercentage);
-
-                if (index >= 5)
+                if (iconIndex >= 5)
                     specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "critical");
                 else
-                    specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "health" + index);
+                    specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "health" + iconIndex);
             }
         }/*
         else
@@ -409,10 +407,9 @@ public sealed partial class SquadEntry : PanelContainer
                                     "dead"
                                 );
                             }
-                            else if (sensorStatus2.DamagePercentage is { } damagePercentage)
+                            else if (sensorStatus2.IconIndex is { } iconIndex)
                             {
-                                var index = MathF.Round(4f * damagePercentage);
-                                if (index >= 5)
+                                if (iconIndex >= 5)
                                     specifier = new SpriteSpecifier.Rsi(
                                         new ResPath("Interface/Alerts/human_crew_monitoring.rsi"),
                                         "critical"
@@ -420,7 +417,7 @@ public sealed partial class SquadEntry : PanelContainer
                                 else
                                     specifier = new SpriteSpecifier.Rsi(
                                         new ResPath("Interface/Alerts/human_crew_monitoring.rsi"),
-                                        "health" + index
+                                        "health" + iconIndex
                                     );
                             }
                         }/*

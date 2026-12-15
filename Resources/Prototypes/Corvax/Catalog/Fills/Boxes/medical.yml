@@ -4,9 +4,10 @@
   id: BoxMiniSyringe
   description: A box full of minisyringe.
   components:
-  - type: StorageFill
-    contents:
-      - id: MiniSyringe
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: MiniSyringe
         amount: 9
   - type: Sprite
     layers:
