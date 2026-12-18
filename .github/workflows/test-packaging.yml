@@ -35,7 +35,9 @@ jobs:
     name: Test Packaging
     if: github.actor != 'IanComradeBot' && github.event.pull_request.draft == false
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
+      packages: read
     steps:
       - name: Checkout Master
         uses: actions/checkout@v7
@@ -65,12 +67,6 @@ jobs:
           echo "StrictHostKeyChecking no" >> ~/.ssh/config
           git -c submodule.Secrets.update=checkout submodule update --init
       # Corvax-Secrets-End
-
-      # ubuntu-latest has .NET 10
-      # - name: Setup .NET Core
-      #   uses: actions/setup-dotnet@v5
-      #   with:
-      #     dotnet-version: 10.0.x
 
       - name: Install dependencies
         run: dotnet restore Content.Packaging/Content.Packaging.csproj

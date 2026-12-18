@@ -149,9 +149,9 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
     }
 
     /// <summary>
-    /// Reloads every single character setup control.
+    /// Reloads the character setup controls and returns their view.
     /// </summary>
-    public void ReloadCharacterSetup()
+    public CharacterSetupGui ReloadCharacterSetup()
     {
         RefreshLobbyPreview();
         var (characterGui, profileEditor) = EnsureGui();
@@ -159,6 +159,7 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
         profileEditor.SetProfile(
             _preferencesManager.Preferences?.SelectedCharacter,
             _preferencesManager.Preferences?.SelectedCharacterIndex);
+        return characterGui;
     }
 
     /// <summary>
