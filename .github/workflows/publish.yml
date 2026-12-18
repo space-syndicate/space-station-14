@@ -6,6 +6,21 @@ concurrency:
 
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: Version tag to apply to the released commit and push (used as-is, e.g. 'wizards-2027-01-v1'. See the last used version number at https://github.com/space-wizards/space-station-14/tags); adds no tag when empty.
+        required: false
+        type: string
+      dry_run:
+        description: Simulate a publish without any external side effects (no push, no PR, no CDN/Discord/RSS uploads, fail at the end to not clog list of successfu PRs because workflow relies on that).
+        required: false
+        default: false
+        type: boolean
+      skip_changelog_and_tag:
+        description: Skip changelog generation, committing it and tagging sources. (ONLY use this if something failed and you need to bypass it).
+        required: false
+        default: false
+        type: boolean
   schedule:
   - cron: '0 1 * * *'
 jobs:
@@ -40,26 +55,26 @@ jobs:
           submodules: 'recursive'
           fetch-depth: 0
           filter: blob:none
-    # Corvax-Secrets-Start
-    - name: Setup secrets
-      env:
-        SSH_KEY: ${{ secrets.SECRETS_PRIVATE_KEY }}
-      if: ${{ env.SSH_KEY != '' }}
-      run: |
-        mkdir -p ~/.ssh
-        echo "${{ secrets.SECRETS_PRIVATE_KEY }}" > ~/.ssh/id_rsa
-        chmod 600 ~/.ssh/id_rsa
-        echo "HOST *" > ~/.ssh/config
-        echo "  Hostname github.com" >> ~/.ssh/config
-        echo "  Port 22" >> ~/.ssh/config
-        echo "  StrictHostKeyChecking no" >> ~/.ssh/config
-        git clone git@github.com:corvax-nexus/secrets.git Secrets
-        cp -R Secrets/Resources/Prototypes Resources/Prototypes/CorvaxSecrets
-        cp -R Secrets/Resources/ServerPrototypes Resources/Prototypes/CorvaxSecretsServer
-        cp -R Secrets/Resources/Locale Resources/Locale/ru-RU/corvax-secrets
-        cp -R Secrets/Resources/Textures Resources/Textures/CorvaxSecrets
-        cp -R Secrets/Resources/Audio Resources/Audio/CorvaxSecrets
-    # Corvax-Secrets-End
+      # Corvax-Secrets-Start
+      - name: Setup secrets
+        env:
+          SSH_KEY: ${{ secrets.SECRETS_PRIVATE_KEY }}
+        if: ${{ env.SSH_KEY != '' }}
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SECRETS_PRIVATE_KEY }}" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+          echo "HOST *" > ~/.ssh/config
+          echo "  Hostname github.com" >> ~/.ssh/config
+          echo "  Port 22" >> ~/.ssh/config
+          echo "  StrictHostKeyChecking no" >> ~/.ssh/config
+          git clone git@github.com:corvax-nexus/secrets.git Secrets
+          cp -R Secrets/Resources/Prototypes Resources/Prototypes/CorvaxSecrets
+          cp -R Secrets/Resources/ServerPrototypes Resources/Prototypes/CorvaxSecretsServer
+          cp -R Secrets/Resources/Locale Resources/Locale/ru-RU/corvax-secrets
+          cp -R Secrets/Resources/Textures Resources/Textures/CorvaxSecrets
+          cp -R Secrets/Resources/Audio Resources/Audio/CorvaxSecrets
+      # Corvax-Secrets-End
 
       - name: Setup .NET Core
         uses: actions/setup-dotnet@v5
@@ -75,13 +90,14 @@ jobs:
         run: dotnet restore Content.Packaging/Content.Packaging.csproj
 
       - name: Get last publish SHA
+        if: ${{ github.repository == 'space-wizards/space-station-14' }}
         id: last-publish
         run: Tools/actions_get_last_publish_sha.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Update changelog
-        if: ${{ github.event.inputs.skip_changelog_and_tag != 'true' }}
+        if: ${{ github.repository == 'space-wizards/space-station-14' && github.event.inputs.skip_changelog_and_tag != 'true' }}
         run: |
           dotnet tool install --global SpaceWizards.ChangelogTool --version 1.0.8
           ss14-changelog update -d Resources/Changelog -s ${LAST_PUBLISH_SHA}
@@ -94,7 +110,7 @@ jobs:
           LAST_PUBLISH_SHA: ${{ steps.last-publish.outputs.last_publish_sha }}
 
       - name: Commit and push changelog changes
-        if: ${{ github.event.inputs.skip_changelog_and_tag != 'true' }}
+        if: ${{ github.repository == 'space-wizards/space-station-14' && github.event.inputs.skip_changelog_and_tag != 'true' }}
         id: changelog
         run: |
           git config user.name "Space-Wizards-Bot"
@@ -121,7 +137,7 @@ jobs:
           GH_TOKEN: ${{ secrets.CL_ACCESS_TOKEN }}
 
       - name: Tag version commit
-        if: ${{ github.event.inputs.skip_changelog_and_tag != 'true' && github.event.inputs.version != '' }}
+        if: ${{ github.repository == 'space-wizards/space-station-14' && github.event.inputs.skip_changelog_and_tag != 'true' && github.event.inputs.version != '' }}
         env:
           GH_TOKEN: ${{ secrets.CL_ACCESS_TOKEN }}
           VERSION_TAG: ${{ github.event.inputs.version }}
@@ -137,6 +153,7 @@ jobs:
           fi
 
       - name: Create PR from stable to master
+        if: ${{ github.repository == 'space-wizards/space-station-14' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_TITLE: Stable to master sync after publish${{ inputs.version && format(' ({0})', inputs.version) || '' }}
@@ -166,11 +183,15 @@ jobs:
       - name: Package client
         run: dotnet run --project Content.Packaging client --no-wipe-release
 
+      - name: Route to direct IP
+        run: echo "${{ secrets.CDN_DIRECT }} cdn.station14.ru" | sudo tee -a /etc/hosts
+
       - name: Publish version
         run: Tools/publish_multi_request.py
         env:
           PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
           GITHUB_REPOSITORY: ${{ vars.GITHUB_REPOSITORY }}
+          FORK_ID: ${{ vars.FORK_ID }}
 
     #    - name: Publish changelog (Discord)
     #      run: Tools/actions_changelogs_since_last_run.py
