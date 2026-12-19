@@ -5,3 +5,8 @@ vape-component-try-use-vape-forced = { CAPITALIZE($user) } пытается за
 vape-component-try-use-vape-forced-user = Вы заставляете { $target } затянуться вейпом.
 vape-component-try-use-vape = Вы пытаетесь затянуться вейпом.
 vape-component-vape-empty = Вейп пуст!
+
+# Verb
+vape-component-verb-text = Затянуться
+vape-component-verb-description-enabled = Затянуться через {THE($item)}.
+vape-component-verb-description-empty = {CAPITALIZE(THE($item))} пуст!

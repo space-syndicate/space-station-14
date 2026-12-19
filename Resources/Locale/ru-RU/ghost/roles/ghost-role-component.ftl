@@ -160,6 +160,9 @@ ghost-role-information-skeleton-biker-description = Колесите на сво
 ghost-role-information-closet-skeleton-name = Скелет из шкафа
 ghost-role-information-closet-skeleton-description = Вы, похоже, один из старейших сотрудников станции! Верните себе прежнюю должность или устройте хаос! Мир в ваших руках.
 
+ghost-role-information-greytider-name = Грейтайдер
+ghost-role-information-greytider-description = Грейтайд по всему миру! Покажите этим высокомерным "трудоустроенным" людям, кто здесь на самом деле главный.
+
 ghost-role-information-remilia-name = Ремилия, фамильяр священника
 ghost-role-information-remilia-description = Слушайтесь и повинуйтесь священнику. Ешьте фрукты. Громко кричите людям в уши и списывайте это на эхолокацию.
 
@@ -188,7 +191,7 @@ ghost-role-information-cburn-agent-name = РХБЗЗ Оперативник
 ghost-role-information-cburn-agent-description = Высококвалифицированный специалист, способный справиться с любыми угрозами.
 
 ghost-role-information-centcom-official-name = Представитель ЦК
-ghost-role-information-centcom-official-description = Выполняйте обязанности, связанные с работой Центрального командования, такие как инспекция станции, составление служебных характеристик на руководителей и работа с факсом.
+ghost-role-information-centcom-official-description = Сотрудник Центрального командования, подчиняющийся непосредственно корпорации Nanotrasen. Выполняйте официальные административные обязанности, такие как инспектирование станции, проведение аттестаций сотрудников или контроль каналов связи.
 
 ghost-role-information-nukeop-rules = Вы [color={ role-type-team-antagonist-color }][bold]{ role-type-team-antagonist-name }[/bold][/color], в команде с другими Ядерными оперативниками. Помощь агентов на станции не гарантируется.
 

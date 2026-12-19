@@ -2,6 +2,7 @@ cmd-mapping-desc = Создаёт или загружает карту и тел
 cmd-mapping-help = Использование: mapping [MapID] [Path] [Grid]
 cmd-mapping-server = Только игроки могут использовать эту команду.
 cmd-mapping-error = При создании новой карты произошла ошибка.
+cmd-mapping-tools = Используйте `mappingclientsidesetup` для базовых инструментов маппинга.
 cmd-mapping-try-grid = Не удалось загрузить файл как карту. Попытка загрузки файла как грид...
 cmd-mapping-success-load = Создаёт неинициализированную карту из файла { $path } с id { $mapId }.
 cmd-mapping-success-load-grid = Загружен неинициализированный грид с файла { $path } на новую карту с id { $mapId }.

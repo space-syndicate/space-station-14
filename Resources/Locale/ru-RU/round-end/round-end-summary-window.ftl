@@ -6,6 +6,7 @@ round-end-summary-window-gamemode-name-label = Игровой режим был 
 round-end-summary-window-duration-label = Он длился [color=yellow]{ $hours } ч., { $minutes } мин., и { $seconds } сек.
 round-end-summary-window-player-info-if-observer-text = [color=gray]{ $playerOOCName }[/color] был [color=lightblue]{ $playerICName }[/color], наблюдатель.
 round-end-summary-window-player-info-if-not-observer-text = [color=gray]{ $playerOOCName }[/color] был [color={ $icNameColor }]{ $playerICName }[/color], в роли [color=orange]{ $playerRole }[/color].
+round-end-summary-window-player-manifest-tab-search-title = Фильтр:
 round-end-summary-window-player-manifest-tab-search-placeholder = Поиск игроков, должностей, ролей...
 round-end-summary-window-player-manifest-tab-sort-character = Персонаж
 round-end-summary-window-player-manifest-tab-sort-role = Должность
@@ -15,4 +16,3 @@ round-end-summary-window-player-manifest-tab-sort-player-type-antag = Антаг
 round-end-summary-window-player-manifest-tab-sort-player-type-familiar = Фамильяр
 round-end-summary-window-player-manifest-tab-sort-player-type-crew = Экипаж
 round-end-summary-window-player-manifest-tab-sort-player-type-observer = Наблюдатель
-

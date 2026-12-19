@@ -21,3 +21,9 @@ command-description-organ-is =
 
 command-description-organ-of_type =
     Filters to organs of the given type.
+
+command-description-organ-swap =
+    Меняет два органа между телами.
+
+command-description-organ-swap_type =
+    Меняет два органа из разных тел одного типа местами.
