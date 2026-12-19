@@ -17,7 +17,7 @@ ent-ActionChangelingStore = Магазин ДНК
 ent-ActionChangelingVoiceMimic = Подражание голоса
     .desc = Настройте свои голосовые связки так, чтобы они имитировали голос другого человека.
 ent-ActionChangelingVoiceMimicII = Подражание голоса+
-    .desc = Настроййте свою личность, чтобы имитировать другого человека.
+    .desc = Настройте свою личность для имитации другого человека.
 ent-ActionChangelingLastResort = "[color=red]Последний шанс[/color]"
     .desc = В момент нужды мы жертвуем своим нынешним телом, яростно расширяясь, чтобы преодолеть препятствия, и преобразуясь в мозгового червя.
 ent-ActionChangelingTakeOverCorpse = Захватить тело

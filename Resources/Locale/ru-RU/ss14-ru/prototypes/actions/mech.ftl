@@ -7,4 +7,4 @@ ent-ActionMechOpenUI = Панель управления
 ent-ActionMechEject = Покинуть
     .desc = Высаживает пилота из меха.
 ent-ActionMechToggleLight = Переключить фонарик меха
-    .desc = Переключает фонарик меха
+    .desc = Переключает фонарик меха.
