@@ -2,122 +2,14 @@
     "version": 1,
     "license": "CC-BY-SA-3.0",
     "copyright": "Taken and modified from /tg/station113 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets | Service Worker resprite by anno_midi (Discord) and spanky-spanky (Github) | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Boxer, Chaplain, Janitor, Lawyer, Librarian recoloured by K-Dynamic (github) | Cluwne icon by Professor Renderer (Discord) | QuarterMaster modified by K-Dynamic (github) | Mime and Musician recolor by DinnerCalzone (github) at https://github.com/impstation/imp-station-14/commit/233161f02bab7f9f9c03f09f39638ea7c200ee24 | Wizard originally by ScarKy0 (github) at https://github.com/space-wizards/space-station-14/commit/7c6028bc8037306536dca68f3c2cdd5edec56d14, edited by DinnerCalzone (github) | SyndicateCommander/Corpsman/Operative originally by Archeel1 (github) at https://github.com/space-wizards/space-station-14/commit/1a92ada, edited by DinnerCalzone (github), ninja icon by ThatGuyUSA (github), sus icon by YoungThugSS14 (github), TramDriver based on ServiceWorker and made by ketufaispikinut (github)",
-    "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Mindshield icon taken from https://github.com/tgstation/tgstation/blob/master/icons/mob/huds/hud.dmi | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets  | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github)",
+    "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets  | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Mindshield icon taken from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi | All animated icon except mindshield redacted by _Svist_. (Discord)",
     "size": {
         "x": 8,
         "y": 8
     },
     "states": [
         {
-            "name": "Admin"
-        },
-        {
-            "name": "AtmosphericTechnician"
-        },
-        {
-            "name": "Bartender"
-        },
-        {
-            "name": "Borg"
-        },
-        {
-            "name": "Botanist"
-        },
-        {
-            "name": "Boxer"
-        },
-        {
-            "name": "Brigmedic"
-        },
-        {
-            "name": "Captain"
-        },
-        {
-            "name": "CargoTechnician"
-        },
-        {
-            "name": "CBURN"
-        },
-        {
-            "name": "Chaplain"
-        },
-        {
-            "name": "Chef"
-        },
-        {
-            "name": "Chemist"
-        },
-        {
-            "name": "ChiefEngineer"
-        },
-        {
-            "name": "ChiefMedicalOfficer"
-        },
-        {
-            "name": "Clown"
-        },
-        {
-            "name": "Cluwne"
-        },
-        {
-            "name": "Detective"
-        },
-        {
-            "name": "DeathSquad"
-        },
-        {
-            "name": "ERTChaplain"
-        },
-        {
-            "name": "ERTEngineer"
-        },
-        {
-            "name": "ERTJanitor"
-        },
-        {
-            "name": "ERTLeader"
-        },
-        {
-            "name": "ERTMedical"
-        },
-        {
-            "name": "ERTSecurity"
-        },
-        {
-            "name": "Geneticist"
-        },
-		{
-            "name": "HeadOfPersonnel"
-        },
-        {
-            "name": "HeadOfSecurity"
-        },
-        {
-            "name": "HeadRevolutionary"
-        },
-        {
-            "name": "InitialInfected"
-        },
-        {
-            "name": "Janitor"
-        },
-        {
-            "name": "Lawyer"
-        },
-        {
-            "name": "Librarian"
-        },
-        {
-            "name": "MedicalDoctor"
-        },
-        {
-            "name": "MedicalIntern"
-        },
-        {
-            "name": "Mime"
-        },
-        {
-            "name": "MindShield",
+            "name": "Admin",
             "delays": [
                 [
                     1.0,
@@ -126,130 +18,672 @@
             ]
         },
         {
-            "name": "Musician"
+            "name": "AtmosphericTechnician",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Nanotrasen"
+            "name": "Bartender",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Ninja"
+            "name": "Borg",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "NoId"
+            "name": "Botanist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Boxer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Brigmedic",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Captain",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "CargoTechnician",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "CBURN",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Chaplain",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Chef",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Chemist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ChiefEngineer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ChiefMedicalOfficer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Clown",
+            "delays": [
+                [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Cluwne",
+            "delays": [
+                [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Detective",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "DeathSquad",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTChaplain",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTEngineer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTJanitor",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTLeader",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTMedical",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "ERTSecurity",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Geneticist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+		{
+            "name": "HeadOfPersonnel",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "HeadOfSecurity",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "HeadRevolutionary"
+        },
+        {
+            "name": "InitialInfected"
+        },
+        {
+            "name": "Janitor",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Lawyer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Librarian",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "MedicalDoctor",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "MedicalIntern",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Mime",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "MindShield",
+            "delays": [ [ 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1 ] ]
+        },
+        {
+            "name": "Musician",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Nanotrasen",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "Ninja",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
+        },
+        {
+            "name": "NoId",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
             "name": "ParadoxClone"
         },
         {
-            "name": "Paramedic"
+            "name": "Paramedic",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Passenger"
+            "name": "Passenger",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Pirate"
+            "name": "Pirate",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Prisoner"
+            "name": "Prisoner",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Psychologist"
+            "name": "Psychologist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "QuarterMaster"
+            "name": "QuarterMaster",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Reporter"
+            "name": "Reporter",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "ResearchAssistant"
+            "name": "ResearchAssistant",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "ResearchDirector"
+            "name": "ResearchDirector",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
             "name": "Revolutionary"
         },
         {
-            "name": "Roboticist"
+            "name": "Roboticist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Scientist"
+            "name": "Scientist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SecurityCadet"
+            "name": "SecurityCadet",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SecurityOfficer"
+            "name": "SecurityOfficer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SeniorCourier"
+            "name": "SeniorCourier",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SeniorEngineer"
+            "name": "SeniorEngineer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SeniorOfficer"
+            "name": "SeniorOfficer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SeniorPhysician"
+            "name": "SeniorPhysician",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SeniorResearcher"
+            "name": "SeniorResearcher",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "ServiceWorker"
+            "name": "ServiceWorker",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "ShaftMiner"
+            "name": "ShaftMiner",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "StationAi"
+            "name": "StationAi",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "StationEngineer"
+            "name": "StationEngineer",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Sus"
+            "name": "Sus",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Syndicate"
+            "name": "Syndicate",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SyndicateCommander"
+            "name": "SyndicateCommander",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SyndicateCorpsman"
+            "name": "SyndicateCorpsman",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "SyndicateOperative"
+            "name": "SyndicateOperative",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "TechnicalAssistant"
+            "name": "TechnicalAssistant",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
             "name": "Unknown"
         },
         {
-            "name": "Virologist"
+            "name": "Virologist",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Visitor"
+            "name": "Visitor",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Warden"
+            "name": "Warden",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Wizard"
+            "name": "Wizard",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
-            "name": "Zookeeper"
+            "name": "Zookeeper",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         },
         {
             "name": "Zombie"
         },
         {
-            "name": "TramDriver"
+            "name": "TramDriver",
+            "delays": [
+                [
+                    1.0,
+                    1.0
+                ]
+            ]
         }
     ]
 }
