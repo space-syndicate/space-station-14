@@ -24,6 +24,7 @@ ent-ClothingUniformJumpsuitMime = костюм мима
     .desc = ...
 ent-ClothingUniformJumpsuitLibrarian = комбинезон библиотекаря
     .desc = Уютный красный джемпер, достойный коллекционера книг.
+#Corvax-Librarian-resprite зелёный>красный
 ent-ClothingUniformJumpsuitCurator = практичный костюм
     .desc = Практично. Слишком практично...
 ent-ClothingUniformJumpsuitPsychologist = костюм психолога

@@ -15,7 +15,10 @@ changeling-devour-begin-windup-self = Наша жуткая пасть раск�
 changeling-devour-begin-windup-others = { CAPITALIZE(POSS-ADJ($user)) } жуткая пасть раскрывается с неземным голодом.
 changeling-devour-begin-consume-self = Наша жуткая пасть глубоко впивается в жертву.
 changeling-devour-begin-consume-others = { CAPITALIZE(POSS-ADJ($user)) } жуткая пасть глубоко впивается в жертву.
-changeling-devour-consume-complete-self = Наша жуткая пасть скрывается, биомасса поглощена.
+changeling-devour-consume-complete-self = { $slotsLeft ->
+                    [1] Биомасса поглощена. Мы должны избавится от личностей чтобы поглотить больше.
+                    *[other] Наша жуткая пасть скрывается. Биомасса поглощена.
+                   }
 changeling-devour-consume-complete-others = { CAPITALIZE(POSS-ADJ($user)) } жуткая пасть прячется.
 
 changeling-devour-doafter-windup = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } лицо раскрывается, готовясь пиршествовать![/color]
@@ -71,8 +74,12 @@ changeling-fleshtomb-not-dead = Мы не можем заточить живое
 changeling-rapid-recovery-dead = Мы недостаточно сильны.
 changeling-rapid-recovery-in-horror-form = Наша форма уже восстанавливается.
 
+# adaptive camouflage
+changeling-adaptive-camouflage-in-horror-form = Нам нет необходимости прятаться!
+
 # other
 changeling-action-fail-generic = Мы не можем сделать это прямо сейчас.
+changeling-action-fail-on-fire = Мы не можем этого сделать пока горим!
 changeling-paused-map-name = Карта хранения личностей генокрада
 changeling-cocoon-success = Мы заключили { THE($target) } в кокон из плоти.
 changeling-cocoon-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } покрывает { THE($target) } массой плоти![/color]

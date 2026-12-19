@@ -12,6 +12,7 @@ ent-ClothingUniformJumpskirtMime = юбка-комбинезон мима
     .desc = ...
 ent-ClothingUniformJumpskirtLibrarian = юбка-комбинезон библиотекаря
     .desc = Уютный красный джемпер, подходящий для хранителя книг.
+#Corvax-Librarian-resprite зелёный>красный
 ent-ClothingUniformJumpskirtCurator = практичная юбка
     .desc = Она практична. Слишком практична...
 ent-ClothingUniformJumpskirtJanimaid = форма горничной
