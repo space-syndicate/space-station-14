@@ -66,26 +66,30 @@
   - SignalTrigger
   - VoiceTrigger
 
-- type: latheRecipePack
-  id: ScienceBoards
-  recipes:
-  - TurboItemRechargerCircuitboard
-  - AutolatheHyperConvectionMachineCircuitboard
-  - ProtolatheHyperConvectionMachineCircuitboard
-  - CircuitImprinterHyperConvectionMachineCircuitboard
-  - TechDiskComputerCircuitboard
-  - FlatpackerMachineCircuitboard
-  - SheetifierMachineCircuitboard
-  - PowerCageRechargerCircuitboard
-  - AnalysisComputerCircuitboard
-  - AnomalyVesselCircuitboard
-  - AnomalyVesselExperimentalCircuitboard
-  - AnomalySynchronizerCircuitboard
-  - APECircuitboard
-  - ArtifactAnalyzerMachineCircuitboard
-  - ArtifactCrusherMachineCircuitboard
-  - StationTeleportersControlCircuitboard
-  - StationTeleporterMachineCircuitboard
+### SILVER TWEAK START
+
+#- type: latheRecipePack 
+#  id: ScienceBoards 
+#  recipes:
+#  - TurboItemRechargerCircuitboard
+#  - AutolatheHyperConvectionMachineCircuitboard
+#  - ProtolatheHyperConvectionMachineCircuitboard
+#  - CircuitImprinterHyperConvectionMachineCircuitboard
+#  - TechDiskComputerCircuitboard
+#  - FlatpackerMachineCircuitboard
+#  - SheetifierMachineCircuitboard
+#  - PowerCageRechargerCircuitboard
+#  - AnalysisComputerCircuitboard
+#  - AnomalyVesselCircuitboard
+#  - AnomalyVesselExperimentalCircuitboard
+#  - AnomalySynchronizerCircuitboard
+#  - APECircuitboard
+#  - ArtifactAnalyzerMachineCircuitboard
+#  - ArtifactCrusherMachineCircuitboard
+#  - StationTeleportersControlCircuitboard
+#  - StationTeleporterMachineCircuitboard
+
+### SILVER TWEAK STOP
 
 - type: latheRecipePack
   id: CameraBoards

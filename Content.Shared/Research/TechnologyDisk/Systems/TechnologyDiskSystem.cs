@@ -93,6 +93,37 @@ public sealed partial class TechnologyDiskSystem : EntitySystem
     }
 
     /// <summary>
+    /// Forces the disk to contain exactly the given recipe, replacing any randomly picked one.
+    /// Tier and discipline are taken from the first technology that unlocks the recipe (lowest tier first),
+    /// if there is none the previous values are left untouched.
+    /// </summary>
+    public void SetRecipe(Entity<TechnologyDiskComponent> ent, ProtoId<LatheRecipePrototype> recipe)
+    {
+        TechnologyPrototype? best = null;
+        foreach (var tech in ProtoMan.EnumeratePrototypes<TechnologyPrototype>())
+        {
+            if (!tech.RecipeUnlocks.Contains(recipe))
+                continue;
+
+            if (best == null || tech.Tier < best.Tier)
+                best = tech;
+        }
+
+        // Not a collection expression: for List<T> the compiler emits CollectionsMarshal.SetCount, which the client sandbox forbids.
+        ent.Comp.Recipes = new List<ProtoId<LatheRecipePrototype>>();
+        ent.Comp.Recipes.Add(recipe);
+        if (best != null)
+        {
+            ent.Comp.Tier = best.Tier;
+            ent.Comp.Discipline = best.Discipline;
+        }
+
+        Dirty(ent);
+        _nameModifier.RefreshNameModifiers(ent.Owner);
+        TrySetVisuals(ent);
+    }
+
+    /// <summary>
     /// Attempts to set tier and discipline visuals based on chosen tier and discipline.
     /// </summary>
     private void TrySetVisuals(Entity<TechnologyDiskComponent> ent)

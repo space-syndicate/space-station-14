@@ -1,0 +1,144 @@
+- type: entity
+  id: MachineReverseEngineering
+  parent: [ ConstructibleMachine, BaseMachinePowered, BaseConstructibleMachineDestructible ]
+  name: reverse engineering machine
+  description: A machine that slowly analyzes strange objects and prints out technology disks with blueprints of what it has learned.
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: Structures/Machines/reverse_engineering_machine.rsi
+    drawdepth: HighFloorObjects
+    layers:
+    - state: icon
+    - state: screen_idle
+      shader: unshaded
+      map: [ "screen" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        screen:
+          True: { visible: true }
+          False: { visible: false }
+      enum.ReverseEngineeringVisuals.State:
+        screen:
+          Idle: { state: screen_idle }
+          Loaded: { state: screen_loaded }
+          Running: { state: screen_working }
+          Stopped: { state: screen_stopped }
+          Completed: { state: screen_done }
+          Destroyed: { state: screen_destroyed }
+  - type: Physics
+    bodyType: Static
+    canCollide: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        mask:
+        - Impassable
+        - HighImpassable
+        - MidImpassable
+      fix2:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+        - BulletImpassable
+        hard: False
+  - type: Transform
+    anchored: true
+  - type: ApcPowerReceiver
+    powerLoad: 500
+  - type: PointLight
+    radius: 1.5
+    energy: 1.5
+    color: "#46c8ff"
+  - type: LitOnPowered
+  # Balance settings. Everything below can be changed without touching the code.
+  - type: ReverseEngineeringMachine
+    slotId: reverseEngineeringSlot
+    cycleInterval: 5 # seconds, 5 seconds per cycle
+    maxPoints: 100
+    resultPoints:
+      Micro: 0.2
+      Minor: 0.4
+      Regular: 0.8
+      Major: 1.2
+      Macro: 1.5
+    # Relative weights of the results for every item difficulty (1-5), in-between values are interpolated.
+    difficultyWeights:
+    - { difficulty: 1, micro: 4, minor: 8, regular: 18, major: 34, macro: 36 }
+    - { difficulty: 2, micro: 8, minor: 14, regular: 22, major: 29, macro: 27 }
+    - { difficulty: 3, micro: 15, minor: 22, regular: 26, major: 22, macro: 15 }
+    - { difficulty: 4, micro: 27, minor: 29, regular: 22, major: 14, macro: 8 }
+    - { difficulty: 5, micro: 36, minor: 34, regular: 18, major: 8, macro: 4 }
+    safeDestroyChance: 0.6 # chance to destroy the item at 100 points with safety mode on
+    unsafePointsMultiplier: 3
+    unsafeRiskIncrease: 0.002 # destruction risk grows by 0.2% every cycle with safety mode off (cumulative)
+    unsafeFinalDestroyChance: 1.0 # chance to destroy the item at 100 points with safety mode off
+    diskPrototype: TechnologyDisk
+    printSound:
+      path: /Audio/Machines/printer.ogg
+    destroySound:
+      collection: GlassCrack
+  - type: ItemSlots
+    slots:
+      reverseEngineeringSlot:
+        name: reverse-engineering-slot-name
+        swap: false # an occupied machine does not accept another item
+        ejectOnBreak: true
+        whitelistFailPopup: reverse-engineering-cannot-process
+        whitelist:
+          components:
+          - ReverseEngenereable
+  - type: ActivatableUI
+    key: enum.ReverseEngineeringUiKey.Key
+  - type: ActivatableUIRequiresPower
+  - type: UserInterface
+    interfaces:
+      enum.ReverseEngineeringUiKey.Key:
+        type: ReverseEngineeringBoundUserInterface
+  - type: Machine
+    board: ReverseEngineeringMachineCircuitboard
+  - type: ContainerContainer
+    containers:
+      machine_board: !type:Container
+      machine_parts: !type:Container
+      reverseEngineeringSlot: !type:ContainerSlot
+  - type: Construction
+    containers:
+    - machine_board
+    - machine_parts
+    - reverseEngineeringSlot
+
+# Example of an item that can be processed by the machine.
+# Add the ReverseEngenereable component to any item prototype in the same way.
+- type: entity
+  parent: BaseItem
+  id: ReverseEngineeringTestItem
+  name: strange device
+  suffix: Reverse engineering test, DO NOT MAP
+  categories: [ DoNotMap ]
+  description: Some kind of strange device. Maybe a reverse engineering machine can learn something from it.
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Research/researchdisk.rsi
+    state: icon
+  - type: ReverseEngenereable
+    difficulty: 3
+    recipes:
+    - recipe: HandHeldMassScanner
+      chance: 0.5
+    - recipe: MiningDrill
+      chance: 0.3
+    - recipe: WeaponDisabler
+      chance: 0.2

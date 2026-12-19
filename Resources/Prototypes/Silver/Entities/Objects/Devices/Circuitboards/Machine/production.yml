@@ -1,0 +1,13 @@
+- type: entity
+  id: ReverseEngineeringMachineCircuitboard
+  parent: BaseMachineCircuitboard
+  name: reverse engineering machine board
+  description: A machine printed circuit board for a reverse engineering machine.
+  components:
+  - type: Sprite
+    state: science
+  - type: MachineBoard
+    prototype: MachineReverseEngineering
+    stackRequirements:
+      Manipulator: 2
+      Glass: 5

@@ -1,0 +1,54 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'reverse-engineering-ui-title'}"
+                      MinSize="520 340"
+                      SetSize="520 340">
+    <BoxContainer Orientation="Horizontal" Margin="10" SeparationOverride="10">
+
+        <!-- Left part: controls, timer and last result -->
+        <BoxContainer Orientation="Vertical" MinWidth="170" MaxWidth="170">
+            <Button Name="StartButton"
+                    Text="{Loc 'reverse-engineering-ui-start'}"
+                    MinSize="64 40" />
+            <Button Name="StopButton"
+                    Text="{Loc 'reverse-engineering-ui-stop'}"
+                    MinSize="64 40"
+                    Margin="0 5 0 0" />
+            <CheckBox Name="SafetyCheckBox"
+                      Text="{Loc 'reverse-engineering-ui-safety'}"
+                      Margin="0 10 0 0" />
+            <Label Name="SafetyHint"
+                   StyleClasses="LabelSubText"
+                   Margin="0 2 0 0" />
+
+            <Control VerticalExpand="True" />
+
+            <controls:Separator StyleClasses="LowDivider" Margin="0 5" />
+            <Label Name="TimerLabel" />
+            <RichTextLabel Name="LastResultLabel" Margin="0 4 0 0" />
+        </BoxContainer>
+
+        <!-- Central part: item window and progress -->
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+            <PanelContainer StyleClasses="BackgroundPanelDark"
+                            VerticalExpand="True"
+                            HorizontalExpand="True"
+                            MinSize="160 160">
+                <SpriteView Name="ItemView"
+                            Scale="4 4"
+                            OverrideDirection="South"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Visible="False" />
+            </PanelContainer>
+            <ProgressBar Name="ProgressBar"
+                         MinValue="0"
+                         MaxValue="100"
+                         SetHeight="26"
+                         Margin="0 8 0 0">
+                <Label Name="ProgressLabel" HorizontalAlignment="Center" />
+            </ProgressBar>
+            <Label Name="StateLabel" HorizontalAlignment="Center" Margin="0 4 0 0" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>
