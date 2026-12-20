@@ -53,14 +53,15 @@ cargo-console-fund-transfer-user-unknown = Неизвестно
 cargo-console-paper-reason-default = Отсутствует
 cargo-console-paper-approver-default = Неизвестный
 cargo-console-paper-print-name = Заказ #{ $orderNumber }
-cargo-console-paper-print-text = [head=2]Заказ #{$orderNumber}[/head]
-    {"[bold]Товар:[/bold]"} {$itemName} (x{$orderQuantity})
-    {"[bold]Запросил by:[/bold]"} {$requester}
-    {"[bold]Причина:[/bold]"} {$reason}
+cargo-console-paper-print-text = [head=2]Заказ #{ $orderNumber }[/head]
+    { "[bold]Товар:[/bold]" } { $itemName } (x{ $orderQuantity })
+    { "[bold]Запросил by:[/bold]" } { $requester }
+    { "[bold]Причина:[/bold]" } { $reason }
 
-    {"[head=3]Информация о заказе[/head]"}
-    {"[bold]Оплатил[/bold]:"} {$account} [font="Monospace"]\[{$accountcode}\][/font]
-    {"[bold]Одобрил:[/bold]"} {$approver}
+    { "[head=3]Информация о заказе[/head]" }
+    { "[bold]Оплатил[/bold]:" } { $account } [font="Monospace"]\[{ $accountcode }\][/font]
+    { "[bold]Одобрил:[/bold]" } { $approver }
+
 # Cargo shuttle console
 cargo-shuttle-console-menu-title = Консоль вызова грузового шаттла
 cargo-shuttle-console-station-unknown = Неизвестно

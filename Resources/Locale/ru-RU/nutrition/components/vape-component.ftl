@@ -8,5 +8,5 @@ vape-component-vape-empty = Вейп пуст!
 
 # Verb
 vape-component-verb-text = Затянуться
-vape-component-verb-description-enabled = Затянуться через {THE($item)}.
-vape-component-verb-description-empty = {CAPITALIZE(THE($item))} пуст!
+vape-component-verb-description-enabled = Затянуться через { THE($item) }.
+vape-component-verb-description-empty = { CAPITALIZE(THE($item)) } пуст!
