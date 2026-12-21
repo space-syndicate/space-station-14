@@ -16,7 +16,7 @@ changeling-devour-begin-windup-others = { CAPITALIZE(POSS-ADJ($user)) } жутк
 changeling-devour-begin-consume-self = Наша жуткая пасть глубоко впивается в жертву.
 changeling-devour-begin-consume-others = { CAPITALIZE(POSS-ADJ($user)) } жуткая пасть глубоко впивается в жертву.
 changeling-devour-consume-complete-self = { $slotsLeft ->
-                    [1] Биомасса поглощена. Мы должны избавится от личностей, чтобы поглотить больше.
+                    [1] Биомасса поглощена. Мы должны избавиться от личностей, чтобы поглотить больше.
                     *[other] Наша жуткая пасть скрывается. Биомасса поглощена.
                    }
 changeling-devour-consume-complete-others = { CAPITALIZE(POSS-ADJ($user)) } жуткая пасть прячется.

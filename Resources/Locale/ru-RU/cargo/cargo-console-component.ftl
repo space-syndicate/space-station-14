@@ -55,7 +55,7 @@ cargo-console-paper-approver-default = Неизвестный
 cargo-console-paper-print-name = Заказ #{ $orderNumber }
 cargo-console-paper-print-text = [head=2]Заказ #{ $orderNumber }[/head]
     { "[bold]Товар:[/bold]" } { $itemName } (x{ $orderQuantity })
-    { "[bold]Запросил by:[/bold]" } { $requester }
+    { "[bold]Запросил:[/bold]" } { $requester }
     { "[bold]Причина:[/bold]" } { $reason }
 
     { "[head=3]Информация о заказе[/head]" }
