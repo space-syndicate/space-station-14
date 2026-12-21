@@ -1,26 +1,26 @@
 command-description-body-insert =
-    Inserts the given organ into the body.
+    Вставляет указанный орган в тело.
 
 command-description-body-organs =
-    Returns all organs contained within the body.
+    Возвращает все органы, содержащиюся в теле.
 
 command-description-organ-parent =
-    Returns the parent of the organ.
+    Возвращает родителя органа.
 
 command-description-organ-children =
-    Returns the children of the organ.
+    Возвращает дочерние органы.
 
 command-description-organ-detach =
-    (DEBUG ONLY) Detaches an organ from its current body into a detached body.
+    (ТОЛЬКО ДЛЯ ДЕБАГА) Отсоединяет орган от текущего тела в отдельное тело.
 
 command-description-organ-attach =
-    Attaches an organ to another organ.
+    Прикрепляет орган к другому органу.
 
 command-description-organ-is =
-    Returns if an organ is the given type.
+    Возвращает, является ли орган указанным типом.
 
 command-description-organ-of_type =
-    Filters to organs of the given type.
+    Фильтрует органы указанного типа.
 
 command-description-organ-swap =
     Меняет два органа между телами.
