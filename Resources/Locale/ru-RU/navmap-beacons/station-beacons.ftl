@@ -14,6 +14,7 @@ station-beacon-warden = Смотритель
 station-beacon-hos = Кабинет ГСБ
 station-beacon-armory = Оружейная
 station-beacon-perma-brig = Пермабриг
+station-beacon-genpop = Общий блок
 station-beacon-detective = Детектив
 station-beacon-courtroom = Зал суда
 station-beacon-law = Офис АВД
@@ -28,6 +29,8 @@ station-beacon-morgue = Морг
 station-beacon-surgery = Операционная
 station-beacon-psychology = Психолог
 station-beacon-clinic = Клиника
+station-beacon-cloning = Клонирование
+station-beacon-virology = Вирусология
 
 station-beacon-science = Научный отдел
 station-beacon-research-and-development = РНД
@@ -98,4 +101,3 @@ station-beacon-escape-pod-SW = Спасательная капсула ЮЗ
 station-beacon-escape-pod-W = Спасательная капсула З
 station-beacon-escape-pod-NW = Спасательная капсула СЗ
 station-beacon-vox = Вокс-комната
-

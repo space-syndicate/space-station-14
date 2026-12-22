@@ -2,7 +2,7 @@
 # Космический Ниндзя
 
   <Box>
-    [color=#999999][italic]"Spider of the night, silent is my bite."[/italic][/color]
+    [color=#999999][italic]"Тьма - мой покров, тишина - мой укус."[/italic][/color]
   </Box>
 
 Космический ниндзя - это роль призрака, случайно появляющаяся в середине и конце игры. Выбрав её, вы получите особое снаряжение, цели и пожелание удачи.
@@ -19,15 +19,15 @@
     <GuideEntityEmbed Entity="PinpointerStation"/>
   </Box>
 
-  ## Your Suit
+  ## Ваш костюм
 
   <Box>
-    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="your visor"/>
-    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="your suit"/>
-    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="your boots"/>
+    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="ваш визор"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="ваш костюм"/>
+    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="ваши ботинки"/>
   </Box>
 
-Так-же у вас есть джетпак и пинпоинтер, который поможет вам найти станцию.
+Также у вас есть джетпак и пинпоинтер, который поможет вам найти станцию.
 
 <GuideEntityEmbed Entity="PinpointerStation" Caption="пинпоинтер"/>
 
@@ -66,16 +66,16 @@
 <GuideEntityEmbed Entity="EnergyKatana" Caption="энергетическая катана"/>
   </Box>
 
-  Your suit's power can be used to materialize temporary weaponry.
+  Энергию вашего костюма можно использовать для создания временного оружия.
 
-  The [color=cyan]throwing star[/color] can be thrown for reliable ranged damage, with [bold]multiple hits able to stun targets[/bold]. Great at a distance or when your gloves' shock are on cooldown. Lasts for 30 seconds.
+  [color=cyan]Сюрикэн[/color] можно использовать для нанесения надёжного урона на расстоянии, причём [bold]несколько попаданий могут оглушить цель[/bold]. Отлично подходит для боя на дистанции или в тех случаях, когда ваши перчатки на перезарядке. Исчезает через 30 секунд.
 
-  The [color=cyan]nanostraps[/color] allow for fast restraints at any time, especially against [bold]stunned targets[/bold]. They are however very brittle; if enough damage is dealt to a cuffed victim or if you try executing them with your sword, [bold]the nanostraps will break[/bold]. Lasts for 60 seconds.
+  [color=cyan]Наноленты[/color] позволяют быстро сковать цель в любой момент. Особенно эффективны против [bold]оглушённых целей[/bold]. Однако они очень хрупкие; если по скованному нанести достаточно урона или попытаться добить его катаной, [bold]наноленты порвутся[/bold]. Исчезают через 60 секунд.
 
 Наносит большой урон и может быть вызвана по желанию, затрачивая энергию костюма пропорционально расстоянию телепортации.
 Пока вы держите её в руках, вы можете телепортироваться в любое место, которое можете видеть, то есть за большинство дверей и окон, но не за стены.
 У этой способности ограниченное количество зарядов, которые восстанавливаются медленно, так что держите пару зарядов про запас на случай, если вам понадобится быстро сбежать.
- 
+
 ## Бомба Клана Паука
 
 <GuideEntityEmbed Entity="SpiderCharge" Caption="бомба клана паука"/>
