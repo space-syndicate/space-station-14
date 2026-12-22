@@ -1,5 +1,6 @@
 mech-equipment-begin-install = { CAPITALIZE($item) } устанавливается...
 mech-equipment-finish-install = Установка { $item } завершена
+mech-cannot-modify-closed-popup = Вы не модифицировать снаряжение, пока кабина закрыта!
 
 mech-equipment-select-popup = Выбрано следующее: { $item }
 mech-equipment-select-none-popup = Ничего не выбрано
