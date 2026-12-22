@@ -1,5 +1,7 @@
 ent-BasePlant = " "
     .desc = " "
+ent-BasePlantTropical = { ent-BasePlant }
+    .desc = { ent-BasePlant.desc }
 ent-WheatPlants = стебель пшеницы
 ent-MeatWheatPlants = стебель мясницы
 ent-OatPlants = стебель овса
