@@ -12,24 +12,24 @@ bounty-console-manifest-entry =
 bounty-console-manifest-reward = Награда: ${ $reward }
 bounty-console-description-label = [color=gray]{ $description }[/color]
 bounty-console-claim-button-text = Принять
-bounty-console-claimed-by-none = Никто
+bounty-console-claimed-by-none = не назначен
 bounty-console-claimed-by-unknown = Неизвестно
 bounty-console-claimed-by-label = Исполнитель: { $claimers }
 bounty-console-status-label = Статус: { $status ->
         [OnShuttle] [color=limegreen]На шаттле[/color]
-        [Waiting] Принят
+        [Waiting] Выполняется
         [Undelivered] [color=orange]Не принят[/color]
         *[other] { $status }
     }
 bounty-console-status = { $status ->
         [OnShuttle] На шаттле
-        [Waiting] Принят
+        [Waiting] Выполняется
         [Undelivered] Не принят
         *[other] { $status }
     }
 bounty-console-status-tooltip = { $status ->
     [OnShuttle] Этот запрос находится на шаттле и готов к доставке на торговую станцию.
-    [Waiting] Этот запрос ожидает выполнения.
+    [Waiting] Этот запрос взят в работу.
     [Undelivered] Этот запрос не был взят в работу.
     *[other] { $status }
     }
