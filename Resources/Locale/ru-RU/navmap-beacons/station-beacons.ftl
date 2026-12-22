@@ -29,7 +29,7 @@ station-beacon-morgue = Морг
 station-beacon-surgery = Операционная
 station-beacon-psychology = Психолог
 station-beacon-clinic = Клиника
-station-beacon-cloning = Клонёрка
+station-beacon-cloning = Клонирование
 station-beacon-virology = Вирусология
 
 station-beacon-science = Научный отдел

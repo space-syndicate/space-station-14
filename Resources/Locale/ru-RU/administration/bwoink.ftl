@@ -22,7 +22,7 @@ admin-ahelp-admin-only = Только Админ
 admin-ahelp-admin-only-tooltip = Если отмечено, сообщение не будет видно игроку,
     но будет видно админам и будет отправлено в Дискорд.
 admin-ahelp-anonymize = Анонимизировать
-admin-ahelp-anonymize-tooltip = Зашифровать имена.
+admin-ahelp-anonymize-tooltip = Скрыть имена.
 admin-ahelp-anonymous-admin-decorator = (admin)
 admin-ahelp-anonymous-player-name = Участник
 admin-ahelp-copy-buffer = Скопировать журнал сообщений в буфер обмена.

@@ -2,7 +2,7 @@ command-description-body-insert =
     Вставляет указанный орган в тело.
 
 command-description-body-organs =
-    Возвращает все органы, содержащиюся в теле.
+    Возвращает все органы, содержащиеся в теле.
 
 command-description-organ-parent =
     Возвращает родителя органа.
