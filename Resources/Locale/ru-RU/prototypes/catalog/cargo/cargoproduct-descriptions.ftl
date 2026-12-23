@@ -13,4 +13,4 @@ cargoproduct-description-material-silver = 30 слитков серебра.
 
 # Science
 cargoproduct-name-random-artifact = случайный артефакт
-cargoproduct-description-random-artifact = Странный предмет. Кто знает, что он сделает?
+cargoproduct-description-random-artifact = Странный объект. Кто знает, что он сделает?
