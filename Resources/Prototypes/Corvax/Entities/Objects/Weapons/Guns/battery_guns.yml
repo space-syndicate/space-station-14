@@ -29,7 +29,7 @@
     availableModes:
     - SemiAuto
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+      path: /Audio/Weapons/Guns/Gunshots/laser3.ogg
   - type: MagazineVisuals
     magState: mag
     steps: 5
@@ -50,52 +50,3 @@
   - type: Tag
     tags:
     - Sidearm
-
-- type: entity
-  parent: BaseWeaponBatterySmall
-  id: WeaponEnergyRevolverBlueshield
-  name: blueshield officer's energy revolver
-  description: Matters isn't the weapon's ammo capacity, but how big a hole it leaves in the enemy.
-  suffix: Corvax
-  components:
-  - type: Sprite
-    sprite: Corvax/Objects/Weapons/Guns/Battery/blueshiled_revolver.rsi
-    layers:
-    - state: base
-      map: ["enum.GunVisualLayers.Base"]
-    - state: mag-unshaded-4
-      map: ["enum.GunVisualLayers.MagUnshaded"]
-      shader: unshaded
-  - type: Item
-    storedOffset: -2,-5
-  - type: MagazineVisuals
-    magState: mag
-    steps: 5
-    zeroVisible: false
-  - type: Appearance
-  - type: Clothing
-    sprite: Objects/Weapons/Guns/Battery/pulse_pistol.rsi
-  - type: Gun
-    selectedMode: SemiAuto
-    availableModes:
-    - SemiAuto
-    soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
-  - type: BatteryAmmoProvider
-    proto: RedHeavyLaser
-    fireCost: 187.5
-  - type: BatteryWeaponFireModes
-    fireModes:
-    - proto: RedHeavyLaser
-      fireCost: 187.5
-    - proto: BulletDisabler
-      fireCost: 62.5
-  - type: Battery
-    maxCharge: 1500
-    startingCharge: 1500
-  - type: BatterySelfRecharger
-    autoRechargeRate: 10
-  - type: Tag
-    tags:
-    - Sidearm
-    - LaserWeapon

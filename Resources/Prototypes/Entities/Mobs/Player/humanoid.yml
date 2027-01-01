@@ -561,10 +561,14 @@
     raffle:
       settings: default
     job: CentralCommandOfficial
-  - type: RandomMetadata
-    nameSegments:
-    - NamesOfficial
-    nameFormat: name-format-official
+  # Corvax-Centcom-Start
+  # - type: RandomMetadata
+  #   nameSegments:
+  #   - NamesOfficial
+  #   nameFormat: name-format-official
+  - type: RandomHumanoidAppearance
+    randomizeName: true
+  # Corvax-Centcom-End
   - type: Loadout
     prototypes: [ CentcommGear ]
     roleLoadout: [ RoleSurvivalStandard ]

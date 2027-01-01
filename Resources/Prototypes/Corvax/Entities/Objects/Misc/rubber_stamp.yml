@@ -2,7 +2,7 @@
   name: internal affairs agent's rubber stamp
   parent: RubberStampBase
   id: RubberStampIAA
-  suffix: DO NOT MAP
+  suffix: DO NOT MAP, Corvax
   components:
   - type: Stamp
     stampedName: stamp-component-stamped-name-iaa
@@ -28,6 +28,7 @@
   parent: [RubberStampBase, BaseCommandContraband]
   id: RubberStampMagistrate
   categories: [ DoNotMap ]
+  suffix: DO NOT MAP, Corvax
   components:
   - type: Stamp
     stampedName: stamp-component-stamped-name-magistrate
@@ -52,7 +53,7 @@
   name: specops HQ rubber stamp
   parent: RubberStampBase
   id: RubberStampSpecops
-  categories: [ DoNotMap ]
+  suffix: DO NOT MAP, Corvax
   components:
   - type: Stamp
     stampedName: stamp-component-stamped-name-specops
@@ -73,3 +74,27 @@
       - state: handle-inhand-right
         color: "#454350"
 
+- type: entity
+  name: centcom staff chief rubber stamp
+  parent: RubberStampBase
+  id: RubberStampCentcomStaffChief
+  suffix: DO NOT MAP, Corvax
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-centcom-chief
+    stampedColor: "#fdc052"
+    stampState: "paper_stamp-qm"
+  - type: Sprite
+    layers:
+    - state: stamp-centcom-chief
+      sprite: Corvax/Objects/Misc/stamps.rsi
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#fdc052"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#fdc052"

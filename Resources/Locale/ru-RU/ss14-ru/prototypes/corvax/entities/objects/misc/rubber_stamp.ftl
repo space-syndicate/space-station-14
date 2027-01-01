@@ -1,7 +1,12 @@
 ent-RubberStampIAA = печать агента внутренних дел
     .desc = { ent-RubberStampBase.desc }
-    .suffix = НЕ МАППИТЬ
+    .suffix = НЕ МАППИТЬ, Corvax
 ent-RubberStampMagistrate = печать магистрата
     .desc = { ent-RubberStampBase.desc }
+    .suffix = НЕ МАППИТЬ, Corvax
 ent-RubberStampSpecops = печать штаба спецопераций
     .desc = Власть, которая и не снилась вашему отцу.
+    .suffix = НЕ МАППИТЬ, Corvax
+ent-RubberStampCentcomStaffChief = печать начальника штаба ЦК
+    .desc = { ent-RubberStampBase.desc }
+    .suffix = НЕ МАППИТЬ, Corvax
