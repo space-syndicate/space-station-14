@@ -87,7 +87,9 @@ JobBorg = киборг
 JobBotanist = ботаник
 JobCaptain = капитан
 JobCargoTechnician = грузчик
+# Corvax-Centcom-Start
 JobCentralCommandOfficial = мл. офицер ЦК
+# Corvax-Centcom-End
 JobChaplain = священник
 JobChef = шеф-повар
 JobChemist = химик
