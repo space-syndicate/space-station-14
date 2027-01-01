@@ -8,7 +8,9 @@ job-name-captain = капитан
 job-name-cargotech = грузчик
 job-name-cburn = агент РХБЗЗ
 job-name-ce = старший инженер
-job-name-centcommoff = мл. офицер ЦК
+# Corvax-Centcom-Start
+job-name-centcommoff = мл. офицер ЦК 
+# Corvax-Centcom-End
 job-name-chef = шеф-повар
 job-name-chaplain = священник
 job-name-chemist = химик

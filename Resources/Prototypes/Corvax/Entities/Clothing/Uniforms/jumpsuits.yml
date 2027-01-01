@@ -155,18 +155,6 @@
 
 - type: entity
   parent: ClothingUniformBase
-  id: ClothingUniformJumpsuitCentcomOfficerShirt
-  name: centcom offcers's suit with shirt
-  description: Suit worn by some Central Command HR officers.
-  suffix: Corvax
-  components:
-  - type: Sprite
-    sprite: Corvax/Clothing/Uniforms/Jumpsuit/centcom_shirt.rsi
-  - type: Clothing
-    sprite: Corvax/Clothing/Uniforms/Jumpsuit/centcom_shirt.rsi
-
-- type: entity
-  parent: ClothingUniformBase
   id: ClothingUniformJumpsuitBluesheildOfficer
   name: blueshield officer's jumpsuit
   description: Truly blue.

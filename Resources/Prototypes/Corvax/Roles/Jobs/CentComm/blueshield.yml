@@ -44,14 +44,13 @@
     id: BlueshieldOfficerPDA
     ears: ClothingHeadsetAltCentCom
     belt: ClothingBeltAssault
-    pocket2: PinpointerUniversal
-    suitstorage: WeaponEnergyRevolverBlueshield
+    pocket2: WeaponPulsePistol
+    suitstorage: WeaponSubMachineGunAtreides
   inhand:
-  - WeaponSubMachineGunAtreides
   - TelescopicShield 
   storage:
     back:
-    - Flash
+    - PinpointerUniversal
     - MedkitCombatFilled
     - BodyBagFolded
     - MagazinePistolSubMachineGun

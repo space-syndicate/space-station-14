@@ -2,7 +2,7 @@
   name: NanoTrasen telescopic baton
   parent: BaseItem
   id: NanotrasenTelescopicBat
-  description: Officially, it is a device for the discipline improvement. But in reality it is terrible anti-knee weapon.
+  description: Officially, it is a self-defense device. But it could be used as a terrible anti-knee weapon.
   suffix: Corvax
   components:
   - type: Appearance
@@ -42,7 +42,7 @@
   - type: UseDelay
     delay: 0.5
   - type: StaminaDamageOnHit
-    damage: 20
+    damage: 35
   - type: ItemToggleMeleeWeapon
     activatedSoundOnHit:
       collection: MetalThud

@@ -16,7 +16,7 @@
     - Muted
   startingGear: SpecopsOfficerGear
   icon: "JobIconNanotrasen"
-  supervisors: job-supervisors-centcom-sectoral-command
+  supervisors: job-supervisors-nanotrasen
   accessGroups:
   - AllAccess
   access:
@@ -35,6 +35,7 @@
     mask: CigarGold
     eyes: ClothingEyesGlassesSecurity
     gloves: ClothingHandsGlovesSpecops
+    outerClothing: ClothingOuterCoatSpecopsOfficer
     belt: WeaponPulsePistolM1911
     id: SpecopsOfficerPDA
     ears: ClothingHeadsetAltCentCom

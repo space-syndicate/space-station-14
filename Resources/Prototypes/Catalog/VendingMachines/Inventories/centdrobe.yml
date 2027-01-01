@@ -1,6 +1,13 @@
 - type: vendingMachineInventory
   id: CentDrobeInventory
   categories:
+  # Corvax-Centcom-Start
+  - name: vending-machine-category-bags
+    icon: { entity: ClothingBackpackCentComm }
+    startingInventory:
+      ClothingBackpackCentComm: 3
+      ClothingBackpackSatchelCorporate: 3
+  # Corvax-Centcom-End
   - name: vending-machine-category-uniforms
     icon: { entity: ClothingUniformJumpsuitCentcomOfficer }
     startingInventory:

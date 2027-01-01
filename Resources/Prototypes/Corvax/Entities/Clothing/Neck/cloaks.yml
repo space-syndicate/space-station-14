@@ -1,15 +1,5 @@
 - type: entity
   parent: ClothingNeckBase
-  id: ClothingNeckCloakCentcomBlack
-  name: special operations officer cloak
-  description: The NanoTrasen logo embroidered in gold speaks for itself.
-  suffix: Corvax
-  components:
-    - type: Sprite
-      sprite: Corvax/Clothing/Neck/Cloaks/centcom_officer_black.rsi
-
-- type: entity
-  parent: ClothingNeckBase
   id: ClothingNeckCloakCentcomAdmiral
   name: centcom staff chief's cape
   description: The heavy green cape, worn by Centcom Staff Chief's.

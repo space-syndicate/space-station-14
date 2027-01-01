@@ -23,7 +23,7 @@
     job: CentcomOfficer
   - type: Loadout
     prototypes: [ CentcomOfficerGear ]
-    roleLoadout: [ RoleSurvivalExtendedAntag ] # ОЦК АНТАГОНИСТ АААААААААААА
+    roleLoadout: [ RoleSurvivalExtended ] # ОЦК АНТАГОНИСТ АААААААААААА
 
 - type: entity
   name: CentComm representative
@@ -50,7 +50,7 @@
     job: CentcomRepresentative
   - type: Loadout
     prototypes: [ CentcomRepresentativeGear ]
-    roleLoadout: [ RoleSurvivalExtendedAntag ]
+    roleLoadout: [ RoleSurvivalExtended ]
 
 - type: entity
   name: CentComm staff chief
@@ -144,7 +144,7 @@
     job: NanoTrasenDiplomat
   - type: Loadout
     prototypes: [ NanoTrasenDiplomatGear ]
-    roleLoadout: [ RoleSurvivalExtendedAntag ]
+    roleLoadout: [ RoleSurvivalExtended ]
 
 - type: entity
   name: Blueshield officer
