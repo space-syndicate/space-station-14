@@ -1,14 +1,13 @@
+using System.IO;
 using Content.Shared.Chat;
 using Content.Shared.Corvax.CCCVars;
 using Content.Shared.Corvax.TTS;
 using Content.Shared.GameTicking;
 using Robust.Client.Audio;
-using Robust.Client.ResourceManagement;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Components;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Configuration;
-using Robust.Shared.ContentPack;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
@@ -22,14 +21,12 @@ namespace Content.Client.Corvax.TTS;
 public sealed partial class TTSSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _cfg = default!;
-    [Dependency] private IResourceManager _res = default!;
+    [Dependency] private IAudioManager _audioManager = default!;
     [Dependency] private IRobustRandom _ran = default!;
     [Dependency] private AudioSystem _audio = default!;
 
     private ISawmill _sawmill = default!;
-    private static MemoryContentRoot _contentRoot = new();
     private static readonly ResPath Prefix = ResPath.Root / "TTS";
-    private static bool _contentRootAdded;
 
     private const float WhisperFade = 4f;
     private const float MinimalVolume = -10f;
@@ -55,11 +52,6 @@ public sealed partial class TTSSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
-        if (!_contentRootAdded)
-        {
-            _contentRootAdded = true;
-            _res.AddRoot(Prefix, _contentRoot);
-        }
 
         _sawmill = Logger.GetSawmill("tts");
         _cfg.OnValueChanged(CCCVars.TTSEnabled, OnTtsEnabledChanged, true);
@@ -217,65 +209,59 @@ public sealed partial class TTSSystem : EntitySystem
 
     private void PlayTTSInternal(PlayTTSEvent ev, Action? onComplete = null)
     {
-        var filePath = new ResPath($"{_fileIdx++}.ogg");
-        _contentRoot.AddOrUpdateFile(filePath, ev.Data);
+        // No such file exists: the sandbox blocks IResourceManager.AddRoot, so audio is loaded straight from memory.
+        // The path still has to be unique, because the engine limits concurrent sounds by file name.
+        var filePath = Prefix / $"{_fileIdx++}.ogg";
 
-        using var audioResource = new AudioResource();
-        audioResource.Load(IoCManager.Instance!, Prefix / filePath);
+        using var dataStream = new MemoryStream(ev.Data);
+        var audioStream = _audioManager.LoadAudioOggVorbis(dataStream, filePath.ToString());
 
         var audioParams = AudioParams.Default
             .WithVolume(AdjustVolume(ev.SourceUid == null, ev.IsWhisper, ev.IsRadio))
             .WithMaxDistance(AdjustDistance(ev.IsWhisper));
 
-        var soundSpecifier = new ResolvedPathSpecifier(Prefix / filePath);
+        var soundSpecifier = new ResolvedPathSpecifier(filePath);
 
-        try
+        if (ev.IsRadio)
         {
-            if (ev.IsRadio)
+            var pitch = GetRadioPitch();
+            var variation = GetRadioVariation();
+            var rolloff = GetRadioRolloff();
+
+            var radioParams = audioParams
+                .WithRolloffFactor(rolloff)
+                .WithVariation(variation)
+                .WithPitchScale(pitch);
+
+            PlayRadioWithEffectInternal(audioStream, soundSpecifier, radioParams);
+        }
+        else
+        {
+            Entity<AudioComponent>? audioResult;
+
+            if (ev.SourceUid != null)
             {
-                var pitch = GetRadioPitch();
-                var variation = GetRadioVariation();
-                var rolloff = GetRadioRolloff();
+                var sourceUid = GetEntity(ev.SourceUid.Value);
+                if (TerminatingOrDeleted(sourceUid))
+                {
+                    onComplete?.Invoke();
+                    return;
+                }
 
-                var radioParams = audioParams
-                    .WithRolloffFactor(rolloff)
-                    .WithVariation(variation)
-                    .WithPitchScale(pitch);
-
-                PlayRadioWithEffectInternal(audioResource, soundSpecifier, radioParams);
+                audioResult = _audio.PlayEntity(audioStream, sourceUid, soundSpecifier, audioParams);
             }
             else
             {
-                Entity<AudioComponent>? audioResult;
+                audioResult = _audio.PlayGlobal(audioStream, soundSpecifier, audioParams);
+            }
 
-                if (ev.SourceUid != null)
-                {
-                    var sourceUid = GetEntity(ev.SourceUid.Value);
-                    if (TerminatingOrDeleted(sourceUid))
-                    {
-                        onComplete?.Invoke();
-                        return;
-                    }
-
-                    audioResult = _audio.PlayEntity(audioResource.AudioStream, sourceUid, soundSpecifier, audioParams);
-                }
-                else
-                {
-                    audioResult = _audio.PlayGlobal(audioResource.AudioStream, soundSpecifier, audioParams);
-                }
-
-                if (audioResult != null && _voiceEffectPreset != 0)
-                {
-                    ApplyVoiceEffect(audioResult.Value, _voiceEffectPreset);
-                }
+            if (audioResult != null && _voiceEffectPreset != 0)
+            {
+                ApplyVoiceEffect(audioResult.Value, _voiceEffectPreset);
             }
         }
-        finally
-        {
-            _contentRoot.RemoveFile(filePath);
-        }
 
-        var duration = audioResource.AudioStream?.Length ?? TimeSpan.Zero;
+        var duration = audioStream.Length;
         var delay = duration + TimeSpan.FromSeconds(PlaybackDelay);
 
         Timer.Spawn(delay,
@@ -286,11 +272,11 @@ public sealed partial class TTSSystem : EntitySystem
     }
 
     private void PlayRadioWithEffectInternal(
-        AudioResource audioResource,
+        AudioStream audioStream,
         ResolvedPathSpecifier soundSpecifier,
         AudioParams audioParams)
     {
-        var audioResult = _audio.PlayGlobal(audioResource.AudioStream, soundSpecifier, audioParams);
+        var audioResult = _audio.PlayGlobal(audioStream, soundSpecifier, audioParams);
         if (audioResult == null)
             return;
 
@@ -301,7 +287,7 @@ public sealed partial class TTSSystem : EntitySystem
             .WithVolume(audioParams.Volume - 4f)
             .WithVariation(0.04f);
 
-        _audio.PlayGlobal(audioResource.AudioStream, soundSpecifier, secondParams);
+        _audio.PlayGlobal(audioStream, soundSpecifier, secondParams);
     }
 
     #region Utility Methods
