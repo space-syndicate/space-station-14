@@ -190,8 +190,10 @@ ghost-role-information-ert-medical-description = Оказывайте содей
 ghost-role-information-cburn-agent-name = РХБЗЗ Оперативник
 ghost-role-information-cburn-agent-description = Высококвалифицированный специалист, способный справиться с любыми угрозами.
 
-ghost-role-information-centcom-official-name = Представитель ЦК
-ghost-role-information-centcom-official-description = Сотрудник Центрального командования, подчиняющийся непосредственно корпорации Nanotrasen. Выполняйте официальные административные обязанности, такие как инспектирование станции, проведение аттестаций сотрудников или контроль каналов связи.
+# Corvax-Centcom-Start
+ghost-role-information-centcom-official-name = Младший офицер ЦК
+ghost-role-information-centcom-official-description = Вы - обычный бумагомаратель, клерк на службе у корпорации. Возможно вы будете помогать офицерам с работой, а возможно отправитесь на объект проверять как уборщик ставит знаки мокрого пола, а может и разбираться с командованием - только разбираться, ведь прямых командных полномочий у вас нет.
+# Corvax-Centcom-End
 
 ghost-role-information-nukeop-rules = Вы [color={ role-type-team-antagonist-color }][bold]{ role-type-team-antagonist-name }[/bold][/color], в команде с другими Ядерными оперативниками. Помощь агентов на станции не гарантируется.
 

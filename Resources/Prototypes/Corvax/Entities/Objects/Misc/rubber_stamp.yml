@@ -2,32 +2,33 @@
   name: internal affairs agent's rubber stamp
   parent: RubberStampBase
   id: RubberStampIAA
-  suffix: DO NOT MAP
+  suffix: DO NOT MAP, Corvax
   components:
-    - type: Stamp
-      stampedName: stamp-component-stamped-name-iaa
-      stampedColor: "#33CC33"
-      stampState: "paper_stamp-ok"
-    - type: Sprite
-      layers:
-      - state: stamp-iaa
-        sprite: Corvax/Objects/Misc/stamps.rsi
-    - type: Item
-      inhandVisuals:
-        left:
-        - state: stamp-inhand-left
-        - state: handle-inhand-left
-          color: "#33CC33"
-        right:
-        - state: stamp-inhand-right
-        - state: handle-inhand-right
-          color: "#33CC33"
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-iaa
+    stampedColor: "#33CC33"
+    stampState: "paper_stamp-ok"
+  - type: Sprite
+    layers:
+    - state: stamp-iaa
+      sprite: Corvax/Objects/Misc/stamps.rsi
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#33CC33"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#33CC33"
 
 - type: entity
   name: magistrate's rubber stamp
   parent: [RubberStampBase, BaseCommandContraband]
   id: RubberStampMagistrate
   categories: [ DoNotMap ]
+  suffix: DO NOT MAP, Corvax
   components:
   - type: Stamp
     stampedName: stamp-component-stamped-name-magistrate
@@ -47,3 +48,53 @@
       - state: stamp-inhand-right
       - state: handle-inhand-right
         color: "#eebe35"
+
+- type: entity
+  name: specops HQ rubber stamp
+  parent: RubberStampBase
+  id: RubberStampSpecops
+  suffix: DO NOT MAP, Corvax
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-specops
+    stampedColor: "#454350"
+    stampState: "paper_stamp-lawyer"
+  - type: Sprite
+    layers:
+    - state: stamp-specops
+      sprite: Corvax/Objects/Misc/stamps.rsi
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#454350"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#454350"
+
+- type: entity
+  name: centcom staff chief rubber stamp
+  parent: RubberStampBase
+  id: RubberStampCentcomStaffChief
+  suffix: DO NOT MAP, Corvax
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-centcom-chief
+    stampedColor: "#fdc052"
+    stampState: "paper_stamp-qm"
+  - type: Sprite
+    layers:
+    - state: stamp-centcom-chief
+      sprite: Corvax/Objects/Misc/stamps.rsi
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#fdc052"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#fdc052"

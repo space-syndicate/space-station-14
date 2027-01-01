@@ -1,11 +1,13 @@
 ent-ClothingUniformJumpsuitDeathSquad = униформа Эскадрона смерти
     .desc = Усовершенствованный бронированный комбинезон, используемый спецподразделениями при проведении специальных операций.
-ent-ClothingUniformJumpsuitCentcomAgent = комбинезон агента ЦК
+ent-ClothingUniformJumpsuitCentcomAgent = костюм агента ЦК
     .desc = Костюм, который носят сотрудники Юридического отдела Центрального командования. Пахнет подгоревшим кофе.
-ent-ClothingUniformJumpsuitCentcomOfficial = комбинезон офицера ЦК
-    .desc = Это комбинезон, который носят офицеры Центрального командования.
-ent-ClothingUniformJumpsuitCentcomOfficer = водолазка офицера ЦК
-    .desc = Водолазка, которую носят офицеры Центрального командования.
+# Corvax-Centcom-Start
+ent-ClothingUniformJumpsuitCentcomOfficial = комбинезон младшего офицера ЦК
+    .desc = Это комбинезон, который носят бумагомаратели низшего звена. Несмотря на отсутствие командных полномочий, комбинезон в зелёных цветах придаёт младшим офицерам некий авторитет.
+ent-ClothingUniformJumpsuitCentcomOfficer = комбинезон офицера ЦК
+    .desc = Это комбинезон, который носят полноправные офицеры Центрального командования.
+# Corvax-Centcom-End
 ent-ClothingUniformJumpsuitCentcomFormal = торжественный костюм ЦК
     .desc = Костюм для особых случаев.
 ent-ClothingUniformJumpsuitERTChaplain = униформа священника ОБР

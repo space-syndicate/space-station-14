@@ -18,11 +18,12 @@
 - type: startingGear
   id: CentcommGear
   equipment:
-    head: ClothingHeadHatCentcom
+    # head: ClothingHeadHatCentcom # Corvax-Centcom
     eyes: ClothingEyesGlassesCommand
     ears: ClothingHeadsetAltCentCom
     back: ClothingBackpackCentComm
-    belt: WeaponPistolN1984
+    # belt: WeaponPistolN1984 
+    belt: WeaponDisabler # Corvax-Centcom
     jumpsuit: ClothingUniformJumpsuitCentcomOfficial
     outerClothing: ClothingOuterArmorCentcommCarapace
     gloves: ClothingHandsGlovesCombat
