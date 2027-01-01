@@ -44,24 +44,23 @@ cargo-console-order-not-allowed = Доступ запрещён
 cargo-console-station-not-found = Нет доступной станции
 cargo-console-invalid-product = Неверный ID продукта
 cargo-console-too-many = Слишком много одобренных заказов
-cargo-console-snip-snip = Заказ урезан до вместимости
 cargo-console-insufficient-funds = Недостаточно средств (требуется { $cost })
-cargo-console-unfulfilled = Нет места для выполнения заказа
-cargo-console-trade-station = Отправлено на { $destination }
 cargo-console-unlock-approved-order-broadcast = [bold]Заказ на { $productName } x{ $orderAmount }[/bold], стоимостью [bold]{ $cost }[/bold], был одобрен [bold]{ $approver }[/bold]
-cargo-console-fund-withdraw-broadcast = [bold]{ $name } снял { $amount } кредитов с { $name1 } \[{ $code1 }\]
+cargo-console-fund-withdraw-broadcast = [bold]{ $name } снял { $amount } кредитов с { $name1 } \[{ $code1 }\][/bold]
 cargo-console-fund-transfer-broadcast = [bold]{ $name } перевёл { $amount } кредитов { $name1 } \[{ $code1 }\] на { $name2 } \[{ $code2 }\][/bold]
 cargo-console-fund-transfer-user-unknown = Неизвестно
 
 cargo-console-paper-reason-default = Отсутствует
 cargo-console-paper-approver-default = Неизвестный
 cargo-console-paper-print-name = Заказ #{ $orderNumber }
-cargo-console-paper-print-text = Заказ #{ $orderNumber }
-    Товар: { $itemName }
-    Кол-во: { $orderQuantity }
-    Запросил: { $requester }
-    Причина: { $reason }
-    Одобрил: { $approver }
+cargo-console-paper-print-text = [head=2]Заказ #{ $orderNumber }[/head]
+    { "[bold]Товар:[/bold]" } { $itemName } (x{ $orderQuantity })
+    { "[bold]Запросил:[/bold]" } { $requester }
+    { "[bold]Причина:[/bold]" } { $reason }
+
+    { "[head=3]Информация о заказе[/head]" }
+    { "[bold]Оплатил[/bold]:" } { $account } [font="Monospace"]\[{ $accountcode }\][/font]
+    { "[bold]Одобрил:[/bold]" } { $approver }
 
 # Cargo shuttle console
 cargo-shuttle-console-menu-title = Консоль вызова грузового шаттла
@@ -89,9 +88,10 @@ cargo-funding-alloc-console-label-save-fail = [bold]Разделение выр�
 }{ $val }%)[/color]
 
 # Slip template
-cargo-acquisition-slip-body = [head=3]Детали актива[/head] { "[bold]Товар:[/bold]" } { $product }
+cargo-acquisition-slip-body = [head=3]Детали актива[/head]
+    { "[bold]Товар:[/bold]" } { $product }
     { "[bold]Описание:[/bold]" } { $description }
-    { "[bold]Цена за единицу:[/bold" }] ${ $unit }
+    { "[bold]Цена за единицу:[/bold]" } ${ $unit }
     { "[bold]Количество:[/bold]" } { $amount }
     { "[bold]Сумма:[/bold]" } ${ $cost }
 

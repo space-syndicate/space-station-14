@@ -76,6 +76,11 @@ namespace Content.Client.Lobby.UI
             // Corvax-Sponsors-End
         }
 
+        public void AttachJoinRoundPanel(Control panel)
+        {
+            JoinRoundStripeBack.AddChild(panel);
+        }
+
         /// <summary>
         /// Disposes and reloads all character picker buttons from the preferences data.
         /// </summary>

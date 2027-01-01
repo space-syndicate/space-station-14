@@ -3,8 +3,10 @@
   parent: BriefcaseBrown
   suffix: IAA
   components:
-    - type: StorageFill
-      contents:
-        - id: PrinterDocFlatpack
-        - id: BoxFolderBlackThreePapers
-        - id: BoxFolderRedEmpty
+    - type: EntityTableContainerFill
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: PrinterDocFlatpack
+            - id: BoxFolderBlackThreePapers
+            - id: BoxFolderRedEmpty

@@ -25,7 +25,7 @@ env:
 jobs:
   check_empty_files:
     name: Check for empty files
-    if: github.actor != 'PJBot' && github.event.pull_request.draft == false
+    if: github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7

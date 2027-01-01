@@ -1,5 +1,7 @@
 ent-BasePlant = " "
     .desc = " "
+ent-BasePlantTropical = { ent-BasePlant }
+    .desc = { ent-BasePlant.desc }
 ent-WheatPlants = стебель пшеницы
 ent-MeatWheatPlants = стебель мясницы
 ent-OatPlants = стебель овса
@@ -73,3 +75,6 @@ ent-PyrottonPlants = куст пирохлопока
 ent-CherryPlants = вишневое дерево
 ent-AnomalyBerryPlants = аномальные ягоды
 ent-BloonionPlants = луковица лука-летуна
+ent-SunflowerPlants = подсолнух
+ent-SolarflowerPlants = солнечник
+ent-ShadowflowerPlants = тенецвет

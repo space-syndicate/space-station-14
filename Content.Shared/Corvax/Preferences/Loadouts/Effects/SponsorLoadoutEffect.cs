@@ -1,4 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.CodeAnalysis;
 using Content.Corvax.Interfaces.Shared;
 using Robust.Shared.Network;
 using Robust.Shared.Player;

@@ -6,67 +6,34 @@
   setPreference: false
   startingGear: CentcommGear
   icon: "JobIconNanotrasen"
-  # Corvax-Start
-  supervisors: job-supervisors-centcom
-  # accessGroups:
-  # - AllAccess
+  supervisors: job-supervisors-centcom # Corvax-JobSupervisors
+  accessGroups:
+  - AllAccess
   access:
   - CentralCommand
-  - Command
-  - HeadOfPersonnel
-  - Bar
-  - Service
-  - Maintenance
-  - Janitor
-  - Theatre
-  - Kitchen
-  - Chapel
-  - Hydroponics
-  - External
-  - Cryogenics
-  - Chemistry
-  - Engineering
-  - Research
-  - Detective
-  - Salvage
-  - Security
-  - Brig
-  - Lawyer
-  - Cargo
-  - Atmospherics
-  - Medical
-  - GenpopEnter
-  - GenpopLeave
-  # Corvax-End
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
 
 - type: startingGear
   id: CentcommGear
-  # Corvax-Start
   equipment:
-    jumpsuit: ClothingUniformJumpsuitCentcomOfficial
-    back: ClothingBackpackSatchelLeather
-    neck: ClothingNeckTieSerious
-    shoes: ClothingShoesColorBlack
+    head: ClothingHeadHatCentcom
     eyes: ClothingEyesGlassesCommand
-    gloves: ClothingHandsGlovesColorBlack
+    ears: ClothingHeadsetAltCentCom
+    back: ClothingBackpackCentComm
+    belt: WeaponPistolN1984
+    jumpsuit: ClothingUniformJumpsuitCentcomOfficial
+    outerClothing: ClothingOuterArmorCentcommCarapace
+    gloves: ClothingHandsGlovesCombat
+    shoes: ClothingShoesBootsJackFilled
     id: CentcomPDA
-    ears: ClothingHeadsetCentCom
-    belt: BoxFolderClipboardThreePapers
-    pocket1: WeaponDisabler
-    pocket2: Flash
-  storage:
-    back:
-    - DrinkWaterBottleFull
-    - Zipties
-  # Corvax-End
+    pocket1: BoxFolderCentComClipboardThreePapers
 
 - type: chameleonOutfit
   id: CentralCommandOfficialOutfit
   job: CentralCommandOfficial
   hasMindShield: true
   equipment:
-    neck: ClothingNeckScarfStripedCentcom
     mask: ClothingMaskGasCentcom
+    neck: ClothingNeckScarfStripedCentcom

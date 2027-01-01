@@ -10,3 +10,7 @@ cargoproduct-description-material-plasteel = 30 листов пластали.
 
 cargoproduct-name-material-silver = серебряные слитки
 cargoproduct-description-material-silver = 30 слитков серебра.
+
+# Science
+cargoproduct-name-random-artifact = случайный артефакт
+cargoproduct-description-random-artifact = Странный объект. Кто знает, что он сделает?

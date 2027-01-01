@@ -1,3 +1,7 @@
+ent-DoorRemoteOptionsBase = {" "}
+    .desc = {" "}
+ent-DoorRemoteOptionsCanElectrifyDoors = {" "}
+    .desc = {" "}
 ent-DoorRemoteDefault = пульт от шлюзов
     .desc = Гаджет, позволяющий дистанционно открывать и закрывать шлюзы.
 ent-DoorRemoteCanEletrifyDoors = { ent-DoorRemoteDefault }

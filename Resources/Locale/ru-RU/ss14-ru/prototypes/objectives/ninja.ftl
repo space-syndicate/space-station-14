@@ -12,3 +12,5 @@ ent-TerrorObjective = Призвать угрозу
     .desc = Используйте свои перчатки на консоли связи, чтобы навлечь на станцию ещё одну угрозу.
 ent-MassArrestObjective = Объявите всех в розыск
     .desc = С помощью перчаток взломайте консоль криминальных записей и объявите всю станцию в розыск!
+ent-NinjaKillLimitObjective = { ent-BaseNinjaObjective }
+    .desc = { ent-BaseNinjaObjective.desc }

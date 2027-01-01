@@ -33,3 +33,4 @@ handcuff-component-cuff-interrupt-self-message = Вам помешали зак�
 handcuff-component-cuff-interrupt-buckled-message = Вы не можете пристегнуться в наручниках!
 handcuff-component-cuff-interrupt-unbuckled-message = Вы не можете отстегнуться в наручниках!
 handcuff-component-cannot-drop-cuffs = Вы не можете надеть наручники на { $target }.
+handcuff-component-cuffs-broke = Наручники сломались!

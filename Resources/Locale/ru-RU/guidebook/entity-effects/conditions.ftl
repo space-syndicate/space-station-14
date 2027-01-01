@@ -109,3 +109,11 @@ entity-condition-guidebook-bloodlevel =
                     *[other] уровень крови у цели в диапазоне {NATURALFIXED($min, 2)}% и {NATURALFIXED($max, 2)}%
                  }
     }
+
+entity-condition-guidebook-is-sleeping-condition = цель спит
+
+entity-condition-guidebook-on-fire-condition =
+    цель { $inverted ->
+                    [true] не горит
+                    *[false] горит
+                   }

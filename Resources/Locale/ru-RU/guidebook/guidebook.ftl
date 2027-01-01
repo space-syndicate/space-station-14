@@ -13,3 +13,12 @@ guidebook-error-message = Error Message
 
 guidebook-monkey-unspin = Отперевернуть обезьяну
 guidebook-monkey-disco = Диско обезьяна
+
+guidebook-nested-effect-description =
+    {$chance ->
+        [1] { $effect }
+        *[other] Имеет { NATURALPERCENT($chance, 2) } шанс { $effect }
+    }{ $conditionCount ->
+        [0] .
+        *[other] {" "}когда { $conditions }.
+    }

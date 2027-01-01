@@ -1,4 +1,4 @@
-﻿namespace Content.Corvax.Interfaces.Shared;
+namespace Content.Corvax.Interfaces.Shared;
 
 public interface ISharedDiscordAuthManager
 {

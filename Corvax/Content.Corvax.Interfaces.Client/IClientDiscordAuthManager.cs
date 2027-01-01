@@ -1,4 +1,4 @@
-﻿using Content.Corvax.Interfaces.Shared;
+using Content.Corvax.Interfaces.Shared;
 
 namespace Content.Corvax.Interfaces.Client;
 
